@@ -1,0 +1,84 @@
+body {
+    background: #fdf8f8; /* Soft cream background */
+    background-image: radial-gradient(#e8f0e8 1px, transparent 1px);
+    background-size: 20px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.login-card {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    width: 350px;
+    text-align: center;
+    border: 1px solid #eee;
+}
+
+/* The Letter Logo */
+.logo-icon {
+    font-family: 'Georgia', serif;
+    font-size: 2.5rem;
+    color: #8da399; /* Sage Green */
+    border: 2px solid #8da399;
+    display: inline-block;
+    padding: 10px 15px;
+    border-radius: 50% 0 50% 0; /* Leaf-like shape */
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 1.5rem;
+    color: #4a4a4a;
+    margin: 0;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+p {
+    color: #999;
+    font-size: 0.8rem;
+    margin-bottom: 30px;
+}
+
+.input-container {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-size: 0.85rem;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;
+    outline-color: #d4a5a5; /* Dusty Rose focus */
+}
+
+.btn-login {
+    width: 100%;
+    padding: 12px;
+    background-color: #d4a5a5; /* Dusty Rose */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-login:hover {
+    background-color: #c28e8e;
+}
